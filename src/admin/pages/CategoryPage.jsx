@@ -164,7 +164,7 @@ const CategoryPage = ({ searchQuery = '' }) => {
         <button className="inline-flex h-11 items-center justify-center gap-2 rounded-lg bg-violet-600 px-5 text-sm font-black text-white shadow-lg shadow-violet-200" onClick={() => resetForm()} type="button">
           <FontAwesomeIcon icon={faPlus} />
           Add Category
-        </button>
+        </button> 
         <button
           className="inline-flex h-11 items-center justify-center gap-2 rounded-lg border border-slate-200 bg-white px-5 text-sm font-black text-slate-700 shadow-sm"
           onClick={() => {
